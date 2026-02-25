@@ -1,4 +1,7 @@
-const { useRef, useEffect } = React;
+import { useEffect, useRef } from 'react';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -136,6 +139,4 @@ const ScrollHero = () => {
 };
 
 
-// Render component in the DOM
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(<ScrollHero />);
+export default ScrollHero;
